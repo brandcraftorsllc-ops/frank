@@ -1,0 +1,464 @@
+/* Goodlife Roots — base reset, theme tokens and shared component classes.
+   Extracted verbatim from the reference site's stylesheet (see /reference/styles). */
+*,
+:before,
+:after,
+::backdrop {
+    --tw-border-spacing-x: 0;
+    --tw-border-spacing-y: 0;
+    --tw-translate-x: 0;
+    --tw-translate-y: 0;
+    --tw-rotate: 0;
+    --tw-skew-x: 0;
+    --tw-skew-y: 0;
+    --tw-scale-x: 1;
+    --tw-scale-y: 1;
+    --tw-pan-x: ;
+    --tw-pan-y: ;
+    --tw-pinch-zoom: ;
+    --tw-scroll-snap-strictness: proximity;
+    --tw-gradient-from-position: ;
+    --tw-gradient-via-position: ;
+    --tw-gradient-to-position: ;
+    --tw-ordinal: ;
+    --tw-slashed-zero: ;
+    --tw-numeric-figure: ;
+    --tw-numeric-spacing: ;
+    --tw-numeric-fraction: ;
+    --tw-ring-inset: ;
+    --tw-ring-offset-width: 0px;
+    --tw-ring-offset-color: #fff;
+    --tw-ring-color: #3b82f680;
+    --tw-ring-offset-shadow: 0 0 #0000;
+    --tw-ring-shadow: 0 0 #0000;
+    --tw-shadow: 0 0 #0000;
+    --tw-shadow-colored: 0 0 #0000;
+    --tw-blur: ;
+    --tw-brightness: ;
+    --tw-contrast: ;
+    --tw-grayscale: ;
+    --tw-hue-rotate: ;
+    --tw-invert: ;
+    --tw-saturate: ;
+    --tw-sepia: ;
+    --tw-drop-shadow: ;
+    --tw-backdrop-blur: ;
+    --tw-backdrop-brightness: ;
+    --tw-backdrop-contrast: ;
+    --tw-backdrop-grayscale: ;
+    --tw-backdrop-hue-rotate: ;
+    --tw-backdrop-invert: ;
+    --tw-backdrop-opacity: ;
+    --tw-backdrop-saturate: ;
+    --tw-backdrop-sepia: ;
+    --tw-contain-size: ;
+    --tw-contain-layout: ;
+    --tw-contain-paint: ;
+    --tw-contain-style:
+}
+
+*,
+:before,
+:after {
+    box-sizing: border-box;
+    border: 0 solid #e5e7eb
+}
+
+:before,
+:after {
+    --tw-content: ""
+}
+
+html,
+:host {
+    -webkit-text-size-adjust: 100%;
+    tab-size: 4;
+    font-feature-settings: normal;
+    font-variation-settings: normal;
+    -webkit-tap-highlight-color: transparent;
+    font-family: ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+    line-height: 1.5
+}
+
+body {
+    line-height: inherit;
+    margin: 0
+}
+
+hr {
+    height: 0;
+    color: inherit;
+    border-top-width: 1px
+}
+
+abbr:where([title]) {
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-size: inherit;
+    font-weight: inherit
+}
+
+a {
+    color: inherit;
+    -webkit-text-decoration: inherit;
+    text-decoration: inherit
+}
+
+b,
+strong {
+    font-weight: bolder
+}
+
+code,
+kbd,
+samp,
+pre {
+    font-family: var(--font-mono);
+    font-feature-settings: normal;
+    font-variation-settings: normal;
+    font-size: 1em
+}
+
+small {
+    font-size: 80%
+}
+
+sub,
+sup {
+    vertical-align: baseline;
+    font-size: 75%;
+    line-height: 0;
+    position: relative
+}
+
+sub {
+    bottom: -.25em
+}
+
+sup {
+    top: -.5em
+}
+
+table {
+    text-indent: 0;
+    border-color: inherit;
+    border-collapse: collapse
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    font-family: inherit;
+    font-size: 100%;
+    font-weight: inherit;
+    line-height: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    margin: 0;
+    padding: 0
+}
+
+button,
+select {
+    text-transform: none
+}
+
+button,
+input:where([type=button]),
+input:where([type=reset]),
+input:where([type=submit]) {
+    -webkit-appearance: button;
+    background-color: #0000;
+    background-image: none
+}
+
+:-moz-focusring {
+    outline: auto
+}
+
+:-moz-ui-invalid {
+    box-shadow: none
+}
+
+progress {
+    vertical-align: baseline
+}
+
+::-webkit-inner-spin-button {
+    height: auto
+}
+
+::-webkit-outer-spin-button {
+    height: auto
+}
+
+[type=search] {
+    -webkit-appearance: textfield;
+    outline-offset: -2px
+}
+
+::-webkit-search-decoration {
+    -webkit-appearance: none
+}
+
+::-webkit-file-upload-button {
+    -webkit-appearance: button;
+    font: inherit
+}
+
+summary {
+    display: list-item
+}
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+    margin: 0
+}
+
+fieldset {
+    margin: 0;
+    padding: 0
+}
+
+legend {
+    padding: 0
+}
+
+ol,
+ul,
+menu {
+    margin: 0;
+    padding: 0;
+    list-style: none
+}
+
+dialog {
+    padding: 0
+}
+
+textarea {
+    resize: vertical
+}
+
+input::-moz-placeholder {
+    opacity: 1;
+    color: #9ca3af
+}
+
+textarea::-moz-placeholder {
+    opacity: 1;
+    color: #9ca3af
+}
+
+input::placeholder,
+textarea::placeholder {
+    opacity: 1;
+    color: #9ca3af
+}
+
+button,
+[role=button] {
+    cursor: pointer
+}
+
+:disabled {
+    cursor: default
+}
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+    vertical-align: middle;
+    display: block
+}
+
+img,
+video {
+    max-width: 100%;
+    height: auto
+}
+
+[hidden]:where(:not([hidden=until-found])) {
+    display: none
+}
+
+:root {
+    --background: 15 17% 5%;
+    --foreground: 38 46% 92%;
+    --card: 16 24% 9%;
+    --card-foreground: 38 46% 92%;
+    --popover: 15 17% 5%;
+    --popover-foreground: 38 46% 92%;
+    --primary: 35 100% 55%;
+    --primary-foreground: 15 30% 6%;
+    --secondary: 16 24% 12%;
+    --secondary-foreground: 38 46% 92%;
+    --muted: 16 18% 14%;
+    --muted-foreground: 38 18% 68%;
+    --accent: 327 100% 45%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 2 74% 47%;
+    --destructive-foreground: 38 46% 92%;
+    --border: 32 24% 20%;
+    --input: 32 24% 20%;
+    --ring: 35 100% 55%;
+    --radius: 1rem;
+    --chart-1: 35 100% 55%;
+    --chart-2: 327 100% 45%;
+    --chart-3: 179 82% 35%;
+    --chart-4: 2 74% 47%;
+    --chart-5: 38 46% 92%;
+    --glr-velvet: #0e0b0a;
+    --glr-ink: #1c1411;
+    --glr-marigold: #ff9e1b;
+    --glr-rosa: #e4007c;
+    --glr-turquesa: #10a5a3;
+    --glr-red: #d3261f;
+    --glr-bone: #f4ede1;
+    --glr-soil: #2a1a10;
+    --font-display: "Big Shoulders Display", "Arial Narrow", sans-serif;
+    --font-heading: "Big Shoulders Display", "Arial Narrow", sans-serif;
+    --font-serif: "Instrument Serif", Georgia, serif;
+    --font-body: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 132px
+}
+
+* {
+    border-color: hsl(var(--border))
+}
+
+body {
+    background-color: hsl(var(--background));
+    font-family: var(--font-body);
+    color: hsl(var(--foreground));
+    background-color: var(--glr-velvet);
+    overflow-x: clip
+}
+
+::selection {
+    background: var(--glr-marigold);
+    color: #0e0b0a
+}
+
+.container {
+    width: 100%
+}
+
+@media (width>=640px) {
+    .container {
+        max-width: 640px
+    }
+}
+
+@media (width>=768px) {
+    .container {
+        max-width: 768px
+    }
+}
+
+@media (width>=1024px) {
+    .container {
+        max-width: 1024px
+    }
+}
+
+@media (width>=1280px) {
+    .container {
+        max-width: 1280px
+    }
+}
+
+@media (width>=1536px) {
+    .container {
+        max-width: 1536px
+    }
+}
+
+.glass {
+    -webkit-backdrop-filter: blur(24px);
+    backdrop-filter: blur(24px);
+    background: #0a080773;
+    border: 1px solid #ff9e1b33;
+    box-shadow: 0 28px 80px -34px #ff9e1b61
+}
+
+.glass-deep {
+    -webkit-backdrop-filter: blur(28px);
+    backdrop-filter: blur(28px);
+    background: #080605c7;
+    border: 1px solid #ff9e1b29;
+    box-shadow: 0 40px 120px -40px #000000e6
+}
+
+.glass-soft {
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+    background: #f4ede10f;
+    border: 1px solid #f4ede129
+}
+
+.r28 {
+    border-radius: 28px
+}
+
+.label {
+    font-family: var(--font-body);
+    text-transform: uppercase;
+    letter-spacing: .22em;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.4
+}
+
+.node-dot {
+    background: var(--glr-marigold);
+    border-radius: 999px;
+    width: 7px;
+    height: 7px;
+    display: inline-block;
+    box-shadow: 0 0 14px 4px #ff9e1b99
+}
+
+.no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none
+}
+

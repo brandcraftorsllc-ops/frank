@@ -1,0 +1,94 @@
+{
+  "apron": {
+    "width": 1024,
+    "height": 1024
+  },
+  "booth": {
+    "width": 1024,
+    "height": 1024
+  },
+  "clutch": {
+    "width": 1024,
+    "height": 1024
+  },
+  "coasters": {
+    "width": 1024,
+    "height": 1024
+  },
+  "craftLeather": {
+    "width": 1536,
+    "height": 1024
+  },
+  "craftScreen": {
+    "width": 1536,
+    "height": 1024
+  },
+  "craftSew": {
+    "width": 1536,
+    "height": 1024
+  },
+  "craftTile": {
+    "width": 1536,
+    "height": 1024
+  },
+  "customers": {
+    "width": 1024,
+    "height": 1024
+  },
+  "hero": {
+    "width": 1280,
+    "height": 720
+  },
+  "mural": {
+    "width": 1280,
+    "height": 720
+  },
+  "ornament": {
+    "width": 1024,
+    "height": 1024
+  },
+  "portrait1": {
+    "width": 1024,
+    "height": 1024
+  },
+  "portrait2": {
+    "width": 1024,
+    "height": 1024
+  },
+  "portrait3": {
+    "width": 1024,
+    "height": 1024
+  },
+  "portrait4": {
+    "width": 1024,
+    "height": 1024
+  },
+  "soil": {
+    "width": 1280,
+    "height": 720
+  },
+  "student": {
+    "width": 1024,
+    "height": 1024
+  },
+  "sweatshirt": {
+    "width": 1024,
+    "height": 1024
+  },
+  "tileFramed": {
+    "width": 1024,
+    "height": 1024
+  },
+  "tileSquare": {
+    "width": 1024,
+    "height": 1024
+  },
+  "tilesWall": {
+    "width": 1280,
+    "height": 720
+  },
+  "treeTee": {
+    "width": 1024,
+    "height": 1024
+  }
+}

@@ -1,0 +1,175 @@
+/* Keyframes + animation helpers (marquee, petals, rise, bloom, burst) and reduced-motion handling. */
+@keyframes glr-rise {
+    0% {
+        opacity: 0;
+        transform: translateY(110%)rotate(4deg)
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(0, 0)rotate(0)
+    }
+}
+
+.rise-word {
+    animation: 1s cubic-bezier(.16, 1, .3, 1) both glr-rise;
+    display: inline-block
+}
+
+@keyframes glr-petal-fall {
+    0% {
+        opacity: 0;
+        transform: translateY(-12vh)rotate(0)
+    }
+
+    8% {
+        opacity: .95
+    }
+
+    88% {
+        opacity: .8
+    }
+
+    to {
+        transform: translate3d(var(--drift, 30px), 104vh, 0) rotate(540deg);
+        opacity: 0
+    }
+}
+
+.petal {
+    animation: linear infinite glr-petal-fall
+}
+
+@keyframes glr-sway {
+
+    0%,
+    to {
+        transform: rotate(-1.6deg)
+    }
+
+    50% {
+        transform: rotate(1.6deg)
+    }
+}
+
+.sway {
+    transform-origin: top;
+    animation: 8s ease-in-out infinite glr-sway
+}
+
+@keyframes glr-marquee-left {
+    0% {
+        transform: translate(0, 0)
+    }
+
+    to {
+        transform: translate(-50%)
+    }
+}
+
+@keyframes glr-marquee-right {
+    0% {
+        transform: translate(-50%)
+    }
+
+    to {
+        transform: translate(0, 0)
+    }
+}
+
+.marquee-left {
+    animation: 44s linear infinite glr-marquee-left
+}
+
+.marquee-right {
+    animation: 56s linear infinite glr-marquee-right
+}
+
+@keyframes glr-pulse-pin {
+    0% {
+        box-shadow: 0 0 #e4007c8c
+    }
+
+    70% {
+        box-shadow: 0 0 0 14px #e4007c00
+    }
+
+    to {
+        box-shadow: 0 0 #e4007c00
+    }
+}
+
+.pulse-pin {
+    animation: 2.8s ease-out infinite glr-pulse-pin
+}
+
+@keyframes glr-flicker {
+
+    0%,
+    to {
+        opacity: .92
+    }
+
+    42% {
+        opacity: .6
+    }
+
+    55% {
+        opacity: 1
+    }
+}
+
+.flicker {
+    animation: 6s ease-in-out infinite glr-flicker
+}
+
+@keyframes glr-bloom {
+    0% {
+        opacity: 0;
+        transform: scale(.9)
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1)
+    }
+}
+
+.bloom {
+    animation: .9s cubic-bezier(.16, 1, .3, 1) both glr-bloom
+}
+
+@keyframes glr-burst {
+    0% {
+        opacity: 0;
+        transform: translate(0, 0)scale(.6)
+    }
+
+    25% {
+        opacity: 1
+    }
+
+    to {
+        transform: translate3d(var(--bx, 0px), var(--by, -120px), 0) rotate(var(--br, 240deg));
+        opacity: 0
+    }
+}
+
+.petal-burst {
+    animation: 1.5s cubic-bezier(.2, .8, .3, 1) forwards glr-burst
+}
+
+@media (prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto
+    }
+
+    *,
+    :before,
+    :after {
+        transition-duration: .001ms !important;
+        animation-duration: .001ms !important;
+        animation-iteration-count: 1 !important
+    }
+}
+

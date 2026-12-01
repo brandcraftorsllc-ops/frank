@@ -1,0 +1,36 @@
+{
+  "source": "https://frank-1.base44.app/",
+  "capturedAt": "2026-12-01",
+  "routes": {
+    "/": {
+      "title": "Goodlife Roots — Made by Hand. Rooted in LA.",
+      "description": "Handmade Chicano art Los Angeles. One-of-a-kind tiles, tees, loteria aprons and hand-tooled leather from an East LA artist collective — every purchase funds youth scholarships.",
+      "keywords": "handmade Chicano art Los Angeles, East LA artist collective, loteria aprons, handmade Mexican tiles, Day of the Dead coasters, hand-tooled leather clutch, artist made t-shirts Los Angeles, shop that funds scholarships",
+      "httpStatus": 200
+    },
+    "*": {
+      "note": "Any other path (e.g. /about, /shop, /privacy) returns HTTP 404 and renders a plain 404 view: '404' / 'The page you are looking for does not exist.' / buttons 'Go back' and 'Start over'.",
+      "title": "Goodlife Roots — Handmade by Independent LA Artists Since 1998",
+      "description": "Handmade Chicano art from Los Angeles. One-of-a-kind tiles, shirts, leather and aprons by 22 independent artists — and every purchase funds college scholarships for inner-city youth.",
+      "httpStatus": 404
+    }
+  },
+  "global": {
+    "lang": "en",
+    "charset": "utf-8",
+    "viewport": "width=device-width, initial-scale=1",
+    "theme-color": "#0E0B0A",
+    "og:title": "Goodlife Roots — Made by Hand. Rooted in LA.",
+    "og:description": "An East LA artist collective since 1998. Shop hand-painted tiles, loteria aprons, tooled leather and artist-made tees. Every purchase grows a future.",
+    "og:type": "website",
+    "favicon": "https://media.base44.com/images/public/6b0dca47e2bcb73c2b37bda3/45ffde5ae35349883278d4c4c19ece70_logo.png (saved: reference/assets/logos/favicon-logo.png)"
+  },
+  "notPresentOnReference": [
+    "canonical URL",
+    "og:image / og:url",
+    "Twitter card metadata",
+    "JSON-LD structured data",
+    "robots meta, robots.txt, sitemap.xml"
+  ],
+  "replicaAdditions": "The replica adds canonical, og:url, og:image (cropped from the hero image), Twitter tags, robots meta, Organization + WebSite JSON-LD built only from facts shown on the site, robots.txt and sitemap.xml."
+}
